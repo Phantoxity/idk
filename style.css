@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.marks{
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+.Header{
+    background-color: lightblue;
+    color: black;
+}
+td,th{
+    color: black;
+    padding: 10px;
+}
+th{
+    font-weight: bolder;
+    background-color: lightsteelblue;
+}
+td{
+    background-color: azure;
+}
+td:hover{
+    background-color: skyblue;
+}
